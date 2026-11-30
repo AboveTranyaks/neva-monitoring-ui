@@ -38,6 +38,7 @@
 .gbr-unit-head{justify-content:space-between}
 .gbr-unit-head b,.gbr-role{display:block}.gbr-role{font-size:.65rem;color:#667480;margin-bottom:2px}
 .crew-state{padding:3px 6px;border-radius:10px;font-size:.62rem;font-weight:800}.crew-state.free{background:#dff0e3;color:#236b3a}.crew-state.busy{background:#eceff1;color:#59656e}
+.gbr-unit.inactive{background:#e3e6e8!important;border-color:#b8c0c5!important;color:#6d757a!important;filter:grayscale(1);opacity:.82}.gbr-unit.inactive .gbr-name,.gbr-unit.inactive .gbr-meta strong{color:#6d757a!important;-webkit-text-fill-color:#6d757a!important}.crew-state.inactive{background:#bcc3c7;color:#3f474c}.gbr-unit.inactive button,.icon-button.disabled{cursor:not-allowed;opacity:.55;pointer-events:none}
 .gbr-meta{padding:6px 0;font-size:.68rem;color:#4f5d66}.gbr-meta strong{margin-left:auto;color:#111}.gbr-actions{justify-content:flex-end}
 .dispatch-gbr{height:30px;padding:0 12px;border:1px solid #478b59;border-radius:4px;background:#dcefe1;color:#163e22;font-weight:800;cursor:pointer}.dispatch-gbr:disabled{border-color:#bdc5ca;background:#e9edef;color:#7b858c;cursor:not-allowed}.gbr-actions .icon-button{width:34px;height:30px;font-size:.9rem}
 
@@ -87,6 +88,7 @@ body.resizing-panes{cursor:col-resize;user-select:none}
 .section-heading-actions{display:flex;align-items:center;justify-content:space-between}
 .section-heading-actions h2{margin:0;font:inherit}
 .section-heading-actions button{border:0;background:transparent;color:#0b5ca9;font-weight:700;cursor:pointer}
+.sort-state{border:0;background:transparent;color:inherit;font:inherit;font-weight:700;padding:0;cursor:pointer;white-space:nowrap}.sort-state:hover,.sort-state:focus-visible{text-decoration:underline}.sort-state.active span{color:#0b6cb2}.event-row-arming td{background:#dcecff!important;color:#164f8a}.event-row-disarming td{background:#dcf4e3!important;color:#176633}.event-row-alarm td{background:#ffdfe2!important;color:#a41224;font-weight:700}.event-row-restore td{background:#fff4a8!important;color:#664f00}.event-type{font-weight:800;white-space:nowrap}
 #eventsDialog{width:min(980px,94vw)}
 #eventsDialog header small{display:block;margin-top:3px;color:#667480}
 .event-filters{display:flex;align-items:end;gap:10px;padding:14px 18px;background:#f1f5f7;border-bottom:1px solid var(--line)}
